@@ -469,7 +469,7 @@ const fs = require('fs');
 const os = require('os');
 
 const homeDir = os.homedir();
-const superpowersSkillsDir = path.join(homeDir, '.config/opencode/superpowers/skills');
+const superpowersSkillsDir = path.join(homeDir, '.config/opencode/arckhe-superpowers/skills');
 const personalSkillsDir = path.join(homeDir, '.config/opencode/skills');
 
 /**
@@ -617,7 +617,7 @@ Add after the use_skill tool definition, before closing the tools array:
           const allSkills = [...personalSkills, ...superpowersSkills];
 
           if (allSkills.length === 0) {
-            return 'No skills found. Install superpowers skills to ~/.config/opencode/superpowers/skills/';
+            return 'No skills found. Install superpowers skills to ~/.config/opencode/arckhe-superpowers/skills/';
           }
 
           let output = 'Available skills:\n\n';
@@ -712,7 +712,7 @@ When skills reference tools you don't have, substitute OpenCode equivalents:
 - Utilities and helpers specific to that skill
 
 **Skills naming:**
-- Superpowers skills: \`superpowers:skill-name\` (from ~/.config/opencode/superpowers/skills/)
+- Superpowers skills: \`superpowers:skill-name\` (from ~/.config/opencode/arckhe-superpowers/skills/)
 - Personal skills: \`skill-name\` (from ~/.config/opencode/skills/)
 - Personal skills override superpowers skills when names match
 `;
@@ -788,14 +788,14 @@ git clone https://github.com/obra/superpowers.git ~/.config/opencode/superpowers
 The plugin is included in the superpowers repository you just cloned.
 
 OpenCode will automatically discover it from:
-- `~/.config/opencode/superpowers/.opencode/plugin/superpowers.js`
+- `~/.config/opencode/arckhe-superpowers/.opencode/plugin/superpowers.js`
 
 Or you can link it to the project-local plugin directory:
 
 ```bash
 # In your OpenCode project
 mkdir -p .opencode/plugin
-ln -s ~/.config/opencode/superpowers/.opencode/plugin/superpowers.js .opencode/plugin/superpowers.js
+ln -s ~/.config/opencode/arckhe-superpowers/.opencode/plugin/superpowers.js .opencode/plugin/superpowers.js
 ```
 
 ### 3. Restart OpenCode
@@ -858,13 +858,13 @@ git pull
 
 ### Plugin not loading
 
-1. Check plugin file exists: `ls ~/.config/opencode/superpowers/.opencode/plugin/superpowers.js`
+1. Check plugin file exists: `ls ~/.config/opencode/arckhe-superpowers/.opencode/plugin/superpowers.js`
 2. Check OpenCode logs for errors
 3. Verify Node.js is installed: `node --version`
 
 ### Skills not found
 
-1. Verify skills directory exists: `ls ~/.config/opencode/superpowers/skills`
+1. Verify skills directory exists: `ls ~/.config/opencode/arckhe-superpowers/skills`
 2. Use `find_skills` tool to see what's discovered
 3. Check file structure: each skill should have a `SKILL.md` file
 
@@ -878,7 +878,7 @@ When a skill references a Claude Code tool you don't have:
 
 ## Getting Help
 
-- Report issues: https://github.com/obra/superpowers/issues
+- Report issues: https://github.com/obra/arckhe-superpowers/issues
 - Documentation: https://github.com/obra/superpowers
 ```
 

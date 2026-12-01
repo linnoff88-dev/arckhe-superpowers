@@ -41,7 +41,7 @@ Use OpenCode's native `skill` tool:
 
 ```
 use skill tool to list skills
-use skill tool to load superpowers/brainstorming
+use skill tool to load arckhe-superpowers/brainstorming
 ```
 
 ## Updating
@@ -79,5 +79,5 @@ When skills reference Claude Code tools:
 
 ## Getting Help
 
-- Report issues: https://github.com/obra/superpowers/issues
-- Full documentation: https://github.com/obra/superpowers/blob/main/docs/README.opencode.md
+- Report issues: https://github.com/obra/arckhe-superpowers/issues
+- Full documentation: https://github.com/obra/arckhe-superpowers/blob/main/docs/README.opencode.md

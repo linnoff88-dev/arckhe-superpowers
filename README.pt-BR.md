@@ -92,7 +92,7 @@ ou busque por "superpowers" no marketplace de plugins.
 Diga ao OpenCode:
 
 ```
-Fetch and follow instructions from https://raw.githubusercontent.com/obra/superpowers/refs/heads/main/.opencode/INSTALL.md
+Fetch and follow instructions from https://raw.githubusercontent.com/obra/arckhe-superpowers/refs/heads/main/.opencode/INSTALL.md
 ```
 
 **Documentaçêo detalhada:** [docs/README.opencode.md](docs/README.opencode.md)
@@ -167,7 +167,7 @@ gemini extensions update superpowers
 - **Reduçêo de complexidade** - Simplicidade como objetivo principal
 - **Evidência ao invés de afirmações** - Verifique antes de declarar sucesso
 
-Leia [o anúncio original de lançamento](https://blog.fsck.com/2025/10/09/superpowers/).
+Leia [o anúncio original de lançamento](https://blog.fsck.com/2025/10/09/arckhe-superpowers/).
 
 ## Contribuindo
 
@@ -194,5 +194,5 @@ Licença MIT — veja o arquivo LICENSE para detalhes.
 O Superpowers é construído por [Jesse Vincent](https://blog.fsck.com) e o restante da equipe da [Prime Radiant](https://primeradiant.com).
 
 - **Discord**: [Junte-se a nós](https://discord.gg/35wsABTejz) para suporte da comunidade, perguntas e para compartilhar o que você está construindo com o Superpowers
-- **Issues**: https://github.com/obra/superpowers/issues
-- **Anúncios de lançamento**: [Cadastre-se](https://primeradiant.com/superpowers/) para ser notificado sobre novas versões
+- **Issues**: https://github.com/obra/arckhe-superpowers/issues
+- **Anúncios de lançamento**: [Cadastre-se](https://primeradiant.com/arckhe-superpowers/) para ser notificado sobre novas versões

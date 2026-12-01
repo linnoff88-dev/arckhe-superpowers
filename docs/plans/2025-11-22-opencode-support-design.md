@@ -38,7 +38,7 @@ OpenCode.ai is a coding agent similar to Claude Code and Codex. Previous attempt
    - OpenCode: Plugin module (`.opencode/plugin/superpowers.js`)
 
 3. **Skill Directories**
-   - Core: `~/.config/opencode/superpowers/skills/` (or installed location)
+   - Core: `~/.config/opencode/arckhe-superpowers/skills/` (or installed location)
    - Personal: `~/.config/opencode/skills/` (shadows core skills)
 
 ### Code Reuse Strategy
@@ -198,7 +198,7 @@ export const SuperpowersPlugin = async ({ client, directory, $ }) => {
 ## File Structure
 
 ```
-superpowers/
+arckhe-superpowers/
 ├── lib/
 │   └── skills-core.js           # NEW: Shared skill logic
 ├── .codex/

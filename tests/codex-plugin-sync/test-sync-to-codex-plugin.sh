@@ -231,15 +231,15 @@ EOF
 write_destination_fixture() {
     local repo="$1"
 
-    mkdir -p "$repo/plugins/superpowers/skills/example"
-    printf 'fixture keep\n' > "$repo/plugins/superpowers/.fixture-keep"
-    cat > "$repo/plugins/superpowers/skills/example/SKILL.md" <<'EOF'
+    mkdir -p "$repo/plugins/arckhe-superpowers/skills/example"
+    printf 'fixture keep\n' > "$repo/plugins/arckhe-superpowers/.fixture-keep"
+    cat > "$repo/plugins/arckhe-superpowers/skills/example/SKILL.md" <<'EOF'
 # Example Skill
 
 Fixture content.
 EOF
-    git -C "$repo" add plugins/superpowers/.fixture-keep
-    git -C "$repo" add plugins/superpowers/skills/example/SKILL.md
+    git -C "$repo" add plugins/arckhe-superpowers/.fixture-keep
+    git -C "$repo" add plugins/arckhe-superpowers/skills/example/SKILL.md
 
     commit_fixture "$repo" "Initial destination fixture"
 }
@@ -247,7 +247,7 @@ EOF
 dirty_tracked_destination_skill() {
     local repo="$1"
 
-    cat > "$repo/plugins/superpowers/skills/example/SKILL.md" <<'EOF'
+    cat > "$repo/plugins/arckhe-superpowers/skills/example/SKILL.md" <<'EOF'
 # Example Skill
 
 Locally modified fixture content.
@@ -258,38 +258,38 @@ write_synced_destination_fixture() {
     local repo="$1"
 
     mkdir -p \
-        "$repo/plugins/superpowers/.codex-plugin" \
-        "$repo/plugins/superpowers/.private-journal" \
-        "$repo/plugins/superpowers/assets" \
-        "$repo/plugins/superpowers/skills/example"
+        "$repo/plugins/arckhe-superpowers/.codex-plugin" \
+        "$repo/plugins/arckhe-superpowers/.private-journal" \
+        "$repo/plugins/arckhe-superpowers/assets" \
+        "$repo/plugins/arckhe-superpowers/skills/example"
 
-    cat > "$repo/plugins/superpowers/.codex-plugin/plugin.json" <<EOF
+    cat > "$repo/plugins/arckhe-superpowers/.codex-plugin/plugin.json" <<EOF
 {
   "name": "superpowers",
   "version": "$MANIFEST_VERSION"
 }
 EOF
 
-    cat > "$repo/plugins/superpowers/assets/superpowers-small.svg" <<'EOF'
+    cat > "$repo/plugins/arckhe-superpowers/assets/superpowers-small.svg" <<'EOF'
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"></svg>
 EOF
 
-    printf 'png fixture\n' > "$repo/plugins/superpowers/assets/app-icon.png"
+    printf 'png fixture\n' > "$repo/plugins/arckhe-superpowers/assets/app-icon.png"
 
-    cat > "$repo/plugins/superpowers/skills/example/SKILL.md" <<'EOF'
+    cat > "$repo/plugins/arckhe-superpowers/skills/example/SKILL.md" <<'EOF'
 # Example Skill
 
 Fixture content.
 EOF
 
-    printf 'tracked keep\n' > "$repo/plugins/superpowers/.private-journal/keep.txt"
+    printf 'tracked keep\n' > "$repo/plugins/arckhe-superpowers/.private-journal/keep.txt"
 
     git -C "$repo" add \
-        plugins/superpowers/.codex-plugin/plugin.json \
-        plugins/superpowers/assets/app-icon.png \
-        plugins/superpowers/assets/superpowers-small.svg \
-        plugins/superpowers/skills/example/SKILL.md \
-        plugins/superpowers/.private-journal/keep.txt
+        plugins/arckhe-superpowers/.codex-plugin/plugin.json \
+        plugins/arckhe-superpowers/assets/app-icon.png \
+        plugins/arckhe-superpowers/assets/superpowers-small.svg \
+        plugins/arckhe-superpowers/skills/example/SKILL.md \
+        plugins/arckhe-superpowers/.private-journal/keep.txt
 
     commit_fixture "$repo" "Initial synced destination fixture"
 }
@@ -297,10 +297,10 @@ EOF
 write_stale_ignored_destination_fixture() {
     local repo="$1"
 
-    mkdir -p "$repo/plugins/superpowers/.private-journal"
-    printf 'fixture keep\n' > "$repo/plugins/superpowers/.fixture-keep"
-    printf 'stale ignored leak\n' > "$repo/plugins/superpowers/.private-journal/leak.txt"
-    git -C "$repo" add plugins/superpowers/.fixture-keep
+    mkdir -p "$repo/plugins/arckhe-superpowers/.private-journal"
+    printf 'fixture keep\n' > "$repo/plugins/arckhe-superpowers/.fixture-keep"
+    printf 'stale ignored leak\n' > "$repo/plugins/arckhe-superpowers/.private-journal/leak.txt"
+    git -C "$repo" add plugins/arckhe-superpowers/.fixture-keep
 
     commit_fixture "$repo" "Initial stale ignored destination fixture"
 }
@@ -489,7 +489,7 @@ main() {
     script_source="$(cat "$upstream/scripts/sync-to-codex-plugin.sh")"
     preview_section="$(printf '%s\n' "$preview_output" | sed -n '/^=== Preview (rsync --dry-run) ===$/,/^=== End preview ===$/p')"
     stale_preview_section="$(printf '%s\n' "$stale_preview_output" | sed -n '/^=== Preview (rsync --dry-run) ===$/,/^=== End preview ===$/p')"
-    dirty_skill_path="$dirty_apply_dest/plugins/superpowers/skills/example/SKILL.md"
+    dirty_skill_path="$dirty_apply_dest/plugins/arckhe-superpowers/skills/example/SKILL.md"
 
     echo ""
     echo "Preview assertions..."
@@ -522,7 +522,7 @@ main() {
     echo ""
     echo "Bootstrap assertions..."
     assert_equals "$bootstrap_status" "0" "Bootstrap preview exits successfully"
-    assert_contains "$bootstrap_output" "Mode:     BOOTSTRAP (creating plugins/superpowers/ when absent)" "Bootstrap preview describes directory creation"
+    assert_contains "$bootstrap_output" "Mode:     BOOTSTRAP (creating plugins/arckhe-superpowers/ when absent)" "Bootstrap preview describes directory creation"
     assert_not_contains "$bootstrap_output" "Assets:" "Bootstrap preview omits external assets path"
     assert_contains "$bootstrap_output" "Dry run only. Nothing was changed or pushed." "Bootstrap preview remains dry-run only"
     assert_path_absent "$bootstrap_dest/plugins/superpowers" "Bootstrap preview does not create destination plugin directory"

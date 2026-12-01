@@ -1,8 +1,8 @@
 ï»¿# Superpowers
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -98,7 +98,7 @@ ou busque por "superpowers" no marketplace de plugins.
 Diga ao OpenCode:
 
 ```
-Fetch and follow instructions from https://raw.githubusercontent.com/obra/superpowers/refs/heads/main/.opencode/INSTALL.md
+Fetch and follow instructions from https://raw.githubusercontent.com/obra/arckhe-superpowers/refs/heads/main/.opencode/INSTALL.md
 ```
 
 **DocumentaêÂ§êÂ£o detalhada:** [docs/README.opencode.md](docs/README.opencode.md)
@@ -193,7 +193,7 @@ Duas das principais metodologias de desenvolvimento com agentes de IA ê¢â¬
 - **ReduêÂ§êÂ£o de complexidade** - Simplicidade como objetivo principal
 - **EvidêÂªncia ao invêÂ©s de afirmaêÂ§êÂµes** - Verifique antes de declarar sucesso
 
-Leia [o anêÂºncio original de lanêÂ§amento](https://blog.fsck.com/2025/10/09/superpowers/).
+Leia [o anêÂºncio original de lanêÂ§amento](https://blog.fsck.com/2025/10/09/arckhe-superpowers/).
 
 ## Contribuindo
 
@@ -220,12 +220,12 @@ LicenêÂ§a MIT ê¢â¬â veja o arquivo LICENSE para detalhes.
 O Superpowers êÂ© construêÂ­do por [Jesse Vincent](https://blog.fsck.com) e o restante da equipe da [Prime Radiant](https://primeradiant.com).
 
 - **Discord**: [Junte-se a nêÂ³s](https://discord.gg/35wsABTejz) para suporte da comunidade, perguntas e para compartilhar o que vocêÂª estêÂ¡ construindo com o Superpowers
-- **Issues**: https://github.com/obra/superpowers/issues
-- **AnêÂºncios de lanêÂ§amento**: [Cadastre-se](https://primeradiant.com/superpowers/) para ser notificado sobre novas versêÂµes
+- **Issues**: https://github.com/obra/arckhe-superpowers/issues
+- **AnêÂºncios de lanêÂ§amento**: [Cadastre-se](https://primeradiant.com/arckhe-superpowers/) para ser notificado sobre novas versêÂµes
 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
