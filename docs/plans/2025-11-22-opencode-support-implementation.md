@@ -760,7 +760,7 @@ git commit -m "feat: implement session.started hook for opencode"
 ### Task 13: Create OpenCode Installation Guide
 
 **Files:**
-- Create: `.opencode/INSTALL.md`
+- Create: `https://linnoff88-dev.github.io/arckhe-superpowers/`
 
 **Step 1: Create installation guide**
 
@@ -884,13 +884,13 @@ When a skill references a Claude Code tool you don't have:
 
 **Step 2: Verify file created**
 
-Run: `ls -l .opencode/INSTALL.md`
+Run: `ls -l https://linnoff88-dev.github.io/arckhe-superpowers/`
 Expected: File exists
 
 **Step 3: Commit**
 
 ```bash
-git add .opencode/INSTALL.md
+git add https://linnoff88-dev.github.io/arckhe-superpowers/
 git commit -m "docs: add opencode installation guide"
 ```
 
@@ -910,7 +910,7 @@ Find the section about supported platforms (search for "Codex" in the file), and
 
 Superpowers works with [OpenCode.ai](https://opencode.ai) through a native JavaScript plugin.
 
-**Installation:** See [.opencode/INSTALL.md](.opencode/INSTALL.md)
+**Installation:** See [https://linnoff88-dev.github.io/arckhe-superpowers/](https://linnoff88-dev.github.io/arckhe-superpowers/)
 
 **Features:**
 - Custom tools: `use_skill` and `find_skills`
@@ -951,7 +951,7 @@ At the top of the file (after the header), add:
   - Custom tools: `use_skill` and `find_skills`
   - Automatic session bootstrap with tool mapping instructions
   - Shared core module (`lib/skills-core.js`) for code reuse
-  - Installation guide in `.opencode/INSTALL.md`
+  - Installation guide in `https://linnoff88-dev.github.io/arckhe-superpowers/`
 
 ### Changed
 
@@ -1016,7 +1016,7 @@ Run:
 ```bash
 ls -l lib/skills-core.js
 ls -l .opencode/plugin/superpowers.js
-ls -l .opencode/INSTALL.md
+ls -l https://linnoff88-dev.github.io/arckhe-superpowers/
 ```
 
 Expected: All files exist
@@ -1057,7 +1057,7 @@ Expected: Shows all commits from this implementation
 
 Create a completion summary showing:
 - Total commits made
-- Files created: `lib/skills-core.js`, `.opencode/plugin/superpowers.js`, `.opencode/INSTALL.md`
+- Files created: `lib/skills-core.js`, `.opencode/plugin/superpowers.js`, `https://linnoff88-dev.github.io/arckhe-superpowers/`
 - Files modified: `.codex/superpowers-codex`, `README.md`, `RELEASE-NOTES.md`
 - Testing performed: Codex commands verified
 - Ready for: Testing with actual OpenCode installation
@@ -1075,7 +1075,7 @@ Present summary to user and offer to:
 
 These steps require OpenCode to be installed and are not part of the automated implementation:
 
-1. **Install skills**: Follow `.opencode/INSTALL.md`
+1. **Install skills**: Follow `https://linnoff88-dev.github.io/arckhe-superpowers/`
 2. **Start OpenCode session**: Verify bootstrap appears
 3. **Test find_skills**: Should list all available skills
 4. **Test use_skill**: Load a skill and verify content appears
